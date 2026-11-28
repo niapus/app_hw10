@@ -41,7 +41,7 @@ HTTP/1.1 202 Accepted
 
 ```bash
 
-curl -s http://localhost:8000/jobs/<JOB\_ID>
+curl -s http://localhost:8000/jobs/<JOB_ID>
 
 ```
 
