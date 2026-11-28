@@ -19,9 +19,9 @@ docker compose up --build
 
 curl -i -X POST http://localhost:8000/jobs \\
 
-&#x20; -H "Content-Type: application/json" \\
+-H "Content-Type: application/json" \\
 
-&#x20; -d '{"payload": "hello rabbitmq"}'
+-d '{"payload": "hello rabbitmq"}'
 
 ```
 
@@ -50,17 +50,11 @@ curl -s http://localhost:8000/jobs/<JOB\_ID>
 ```json
 
 {
-
-&#x20; "id": "<JOB_ID>",
-
-&#x20; "payload": "hello rabbitmq",
-
-&#x20; "status": "DONE",
-
-&#x20; "result": "PROCESSED: HELLO RABBITMQ (len=14)",
-
-&#x20; "completedAt": "2026-11-21T17:15:04.123456+00:00"
-
+"id": "<JOB_ID>",
+"payload": "hello rabbitmq",
+"status": "DONE",
+"result": "PROCESSED: HELLO RABBITMQ (len=14)",
+"completedAt": "2026-11-21T17:15:04.123456+00:00"
 }
 
 ```
@@ -72,9 +66,9 @@ curl -s http://localhost:8000/jobs/<JOB\_ID>
 
 2. Перейдите во вкладку Queues and Streams:
 
-&#x20;  - `tasks` — очередь входящих задач (Service A → Service B).
+- `tasks` — очередь входящих задач (Service A → Service B).
 
-&#x20;  - `results` — очередь событий `JobCompleted` (Service B → Service A).
+- `results` — очередь событий `JobCompleted` (Service B → Service A).
 
 
 Ответы на вопросы
